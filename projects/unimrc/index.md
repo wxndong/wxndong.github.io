@@ -1,6 +1,7 @@
 ---
 layout: project
 title: "UniMRC"
+long_title: true
 paper_title: "UniMRC: A Differentiable Multimodal Framework for Unified Curvilinear-Manhattan Mask Rule Checking"
 venue: "ICCAD 2026"
 venue_badge: "ICCAD 2026"

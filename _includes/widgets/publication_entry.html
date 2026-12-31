@@ -21,7 +21,7 @@
     {% endif %}
     <div class="paper-details">
         <p class="paper-venue">{{ venue }}</p>
-        <h3>{{ item.title }}</h3>
+        <h3>{% include widgets/paper_title.html title=item.title %}</h3>
         <p class="authors">{% include widgets/author_list.html authors=item.authors %}</p>
         <div class="paper-links" aria-label="Publication links">
             {% unless paper_url %}<span class="paper-link-placeholder" role="link" aria-disabled="true">Paper</span>{% endunless %}

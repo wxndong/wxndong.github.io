@@ -2,7 +2,8 @@
 layout: project
 title: "VPEvolve"
 paper_title: "VPEvolve: A Self-Evolving Virtual Process Engineer for Computational Lithography"
-venue: "arXiv 2026"
+venue: "ICLR 2027"
+venue_badge: "ICLR 2027"
 permalink: /vpevolve/
 authors_html: >-
   <span class="proj-author"><a class="proj-author-link" href="javascript:void(0)">Tianyi Li</a><sup>1,2*</sup>,</span>
@@ -22,13 +23,11 @@ links:
   arXiv: https://arxiv.org/abs/2609.32473
   Code: https://github.com/True-Litianyi/VPEVOLVE_code
 bibtex: |
-  @misc{li2026vpevolveselfevolvingvirtualprocess,
+  @inproceedings{li2027vpevolve,
     title={VPEvolve: A Self-Evolving Virtual Process Engineer for Computational Lithography},
     author={Tianyi Li and Wenxuan Dong and Donger Luo and Nan Wang and Yanpeng Chen and Jiaqi Liu and Xinyun Zhang and Hao Geng},
-    year={2026},
-    eprint={2609.32473},
-    archivePrefix={arXiv},
-    primaryClass={cs.AI},
+    booktitle={The Fifteenth International Conference on Learning Representations},
+    year={2027},
     url={https://arxiv.org/abs/2609.32473},
   }
 ---

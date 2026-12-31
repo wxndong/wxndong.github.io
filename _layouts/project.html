@@ -15,7 +15,8 @@
 
     <main class="proj-main" id="main">
         <header class="proj-hero">
-            <h1 class="proj-title">{{ page.paper_title | default: page.title }}</h1>
+            {% assign project_title = page.paper_title | default: page.title %}
+            <h1 class="proj-title{% if page.long_title %} proj-title--long{% endif %}">{% include widgets/paper_title.html title=project_title %}</h1>
             {% if page.authors_html %}
             <div class="proj-authors">{{ page.authors_html }}</div>
             {% elsif page.authors %}

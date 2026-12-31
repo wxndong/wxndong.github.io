@@ -3,7 +3,7 @@ title: "VPEvolve: A Self-Evolving Virtual Process Engineer for Computational Lit
 homepage_order: 1
 selected: true
 date: 2026-09-26 12:00:00 +0800
-venue_short: "arXiv 2026"
+venue_short: "ICLR 2027"
 cover: /assets/images/covers/vpevolve-teaser.png
 cover_position: "61% center"
 authors:
@@ -17,6 +17,6 @@ authors:
   - "Hao Geng#"
 links:
   Paper: https://arxiv.org/abs/2609.32473
-  Code: https://github.com/True-Litianyi/VPEVOLVE_code
   Project: /vpevolve/
+  Code: https://github.com/True-Litianyi/VPEVOLVE_code
 ---
