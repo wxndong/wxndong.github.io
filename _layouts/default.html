@@ -5,8 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="Academic homepage of {{ site.data.profile.primary_name }}">
     <title>{{ page.title }} - {{ site.data.profile.primary_name }}</title>
+    {% if page.url == '/' %}{% include newsreader.html %}{% endif %}
     <link rel="icon" type="image/jpeg" sizes="400x400" href="{{ '/assets/icon/icon.jpg' | relative_url }}">
-    <link rel="preload" href="{{ '/assets/fonts/newsreader-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
     {% if jekyll.environment == 'preview' %}
     <meta name="robots" content="noindex, nofollow">
     {% endif %}

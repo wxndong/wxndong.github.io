@@ -1,0 +1,19 @@
+<style>
+    @font-face {
+        font-family: Newsreader;
+        src: url("data:font/woff2;base64,{{ site.data.newsreader.normal }}") format("woff2");
+        font-weight: 400 600;
+        font-display: block;
+    }
+
+    @font-face {
+        font-family: Newsreader;
+        src: url("data:font/woff2;base64,{{ site.data.newsreader.italic }}") format("woff2");
+        font-style: italic;
+        font-display: block;
+    }
+</style>
+<script>
+    document.fonts.load("600 1em Newsreader");
+    document.fonts.load("italic 1em Newsreader");
+</script>
